@@ -1,0 +1,207 @@
+{
+ "key": "1d09b47c",
+ "stars": 0,
+ "contributions": 7,
+ "repos": 5,
+ "followers": 1,
+ "languages": [
+  [
+   "QML",
+   5358843
+  ],
+  [
+   "Kotlin",
+   2026394
+  ],
+  [
+   "Python",
+   349362
+  ],
+  [
+   "GLSL",
+   239758
+  ],
+  [
+   "JavaScript",
+   153803
+  ],
+  [
+   "Rust",
+   36731
+  ],
+  [
+   "CSS",
+   24884
+  ]
+ ],
+ "days": [
+  [
+   {
+    "c": 0,
+    "day": 29,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 30,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 1,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 2,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 3,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 4,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 5,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 0,
+    "day": 6,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 7,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 8,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 9,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 10,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 11,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 12,
+    "today": false
+   }
+  ],
+  [
+   {
+    "c": 1,
+    "day": 13,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 14,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 15,
+    "today": false
+   },
+   {
+    "c": 1,
+    "day": 16,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 17,
+    "today": false
+   },
+   {
+    "c": 2,
+    "day": 18,
+    "today": true
+   },
+   null
+  ]
+ ],
+ "streak": {
+  "current": 1,
+  "longest": 2
+ },
+ "pins": [],
+ "all": [
+  {
+   "name": "exieeeznomain",
+   "url": "https://github.com/exieeeznomain/exieeeznomain",
+   "text": "My GitHub profile",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "profile",
+   "url": "https://github.com/exieeeznomain/profile",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": null,
+   "topics": []
+  },
+  {
+   "name": "pizza-shell-site",
+   "url": "https://github.com/exieeeznomain/pizza-shell-site",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "HTML",
+   "topics": []
+  },
+  {
+   "name": "pizza-shell",
+   "url": "https://github.com/exieeeznomain/pizza-shell",
+   "text": "Wayland desktop shell with macOS Liquid Glass aesthetics, built with Quickshell (Qt6/QML) and Rust.",
+   "fork": false,
+   "stars": 0,
+   "language": "QML",
+   "topics": [
+    "arch-linux",
+    "hyprland",
+    "macos",
+    "niri",
+    "qml",
+    "quickshell",
+    "rust",
+    "wayland"
+   ]
+  },
+  {
+   "name": "rize",
+   "url": "https://github.com/exieeeznomain/rize",
+   "text": "",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": []
+  }
+ ]
+}
