@@ -1,6 +1,6 @@
 {
- "key": "10ad2460",
- "stars": 0,
+ "key": "db67ef58",
+ "stars": 1,
  "contributions": 12,
  "repos": 6,
  "followers": 1,
@@ -146,6 +146,15 @@
  "pins": [],
  "all": [
   {
+   "name": "rize",
+   "url": "https://github.com/exieeeznomain/rize",
+   "text": "",
+   "fork": false,
+   "stars": 1,
+   "language": "Kotlin",
+   "topics": []
+  },
+  {
    "name": "Loom",
    "url": "https://github.com/exieeeznomain/Loom",
    "text": "",
@@ -198,15 +207,6 @@
     "rust",
     "wayland"
    ]
-  },
-  {
-   "name": "rize",
-   "url": "https://github.com/exieeeznomain/rize",
-   "text": "",
-   "fork": false,
-   "stars": 0,
-   "language": "Kotlin",
-   "topics": []
   }
  ]
 }
