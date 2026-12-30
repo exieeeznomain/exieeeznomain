@@ -1,13 +1,13 @@
 {
- "key": "b60ef7ad",
+ "key": "aea5effe",
  "stars": 1,
- "contributions": 16,
- "repos": 6,
+ "contributions": 25,
+ "repos": 7,
  "followers": 1,
  "languages": [
   [
    "QML",
-   5102670
+   5108761
   ],
   [
    "Kotlin",
@@ -15,19 +15,19 @@
   ],
   [
    "Python",
-   359430
+   369769
   ],
   [
    "GLSL",
    239787
   ],
   [
-   "JavaScript",
-   161451
+   "Rust",
+   219253
   ],
   [
-   "Rust",
-   37339
+   "JavaScript",
+   162695
   ],
   [
    "CSS",
@@ -126,7 +126,7 @@
     "today": false
    },
    {
-    "c": 0,
+    "c": 9,
     "day": 30,
     "today": true
    },
@@ -136,7 +136,7 @@
   ]
  ],
  "streak": {
-  "current": 0,
+  "current": 1,
   "longest": 3
  },
  "pins": [],
@@ -148,6 +148,15 @@
    "fork": false,
    "stars": 1,
    "language": "Kotlin",
+   "topics": []
+  },
+  {
+   "name": "serpantinum-rize",
+   "url": "https://github.com/exieeeznomain/serpantinum-rize",
+   "text": "A lightweight music player and playlist importer for the Serpantinum bar and dock",
+   "fork": false,
+   "stars": 0,
+   "language": "Rust",
    "topics": []
   },
   {
