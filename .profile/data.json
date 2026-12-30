@@ -1,6 +1,6 @@
 {
- "key": "aea5effe",
- "stars": 1,
+ "key": "28ac1322",
+ "stars": 2,
  "contributions": 25,
  "repos": 7,
  "followers": 1,
@@ -142,6 +142,24 @@
  "pins": [],
  "all": [
   {
+   "name": "pizza-shell",
+   "url": "https://github.com/exieeeznomain/pizza-shell",
+   "text": "Wayland desktop shell with macOS Liquid Glass aesthetics, built with Quickshell (Qt6/QML) and Rust.",
+   "fork": false,
+   "stars": 1,
+   "language": "QML",
+   "topics": [
+    "arch-linux",
+    "hyprland",
+    "macos",
+    "niri",
+    "qml",
+    "quickshell",
+    "rust",
+    "wayland"
+   ]
+  },
+  {
    "name": "rize",
    "url": "https://github.com/exieeeznomain/rize",
    "text": "",
@@ -194,24 +212,6 @@
    "stars": 0,
    "language": "HTML",
    "topics": []
-  },
-  {
-   "name": "pizza-shell",
-   "url": "https://github.com/exieeeznomain/pizza-shell",
-   "text": "Wayland desktop shell with macOS Liquid Glass aesthetics, built with Quickshell (Qt6/QML) and Rust.",
-   "fork": false,
-   "stars": 0,
-   "language": "QML",
-   "topics": [
-    "arch-linux",
-    "hyprland",
-    "macos",
-    "niri",
-    "qml",
-    "quickshell",
-    "rust",
-    "wayland"
-   ]
   }
  ]
 }
